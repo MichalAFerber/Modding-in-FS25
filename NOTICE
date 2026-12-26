@@ -15,7 +15,7 @@ its own license.
    Bundled:   fonts/jetbrains-mono-latin-variable.woff2
 
 2. Plausible Analytics
-   Loaded at runtime from a self-hosted instance (plausible.thompsonblack.us).
+   Loaded at runtime from a self-hosted instance (plausible.tgwab.us).
    Not bundled in this repository.
    License:   GNU Affero General Public License v3.0
 
